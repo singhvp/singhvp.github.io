@@ -4,7 +4,7 @@
 window.PORTFOLIO_DATA = {
 
   watchlist: {
-    updated: "11 Dec 2026, 03:42 AM",
+    updated: "12 Dec 2026, 03:36 AM",
     stocks: [
       { ticker: "ADANIPORTS", name: "Adani Ports", cmp: 1882.8 },
       { ticker: "ASTRAMICRO", name: "Astra Microwave", cmp: 1796.1 },
@@ -20,7 +20,7 @@ window.PORTFOLIO_DATA = {
       { ticker: "EMMFORCE", name: "Emmforce Autotech", cmp: null },
       { ticker: "INTELLECT", name: "Intellect Design Arena", cmp: 564.7 },
       { ticker: "RATEGAIN", name: "RateGain Travel Tech", cmp: 651.7 },
-      { ticker: "NSDL", name: "NSDL", cmp: 772.55 },
+      { ticker: "NSDL", name: "NSDL", cmp: 764.85 },
       { ticker: "NH", name: "Narayana Hrudayalaya", cmp: 2089.5 },
       { ticker: "BDL", name: "Bharat Dynamics", cmp: 1133.9 }
     ]
@@ -88,7 +88,7 @@ window.PORTFOLIO_DATA = {
   },
 
   ipos: {
-    updated: "11 Dec 2026, 03:42 AM",
+    updated: "12 Dec 2026, 03:36 AM",
     listed: [
 
     ],

@@ -4,7 +4,7 @@
 window.PORTFOLIO_DATA = {
 
   watchlist: {
-    updated: "18 Dec 2026, 04:26 PM",
+    updated: "21 Dec 2026, 07:53 PM",
     stocks: [
       { ticker: "ADANIPORTS", name: "Adani Ports", cmp: 1825.4 },
       { ticker: "ASTRAMICRO", name: "Astra Microwave", cmp: 1795.6 },
@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
       { ticker: "ZENTEC", name: "Zen Technologies", cmp: 1860.1 },
       { ticker: "MEDIASSIST", name: "Medi Assist", cmp: 245.55 },
       { ticker: "UNIMECH", name: "Unimech Aerospace", cmp: 2006.9 },
-      { ticker: "GOLDCASE", name: "Goldcase", cmp: 19.49 },
+      { ticker: "GOLDCASE", name: "Goldcase", cmp: 19.62 },
       { ticker: "FEDFINA", name: "Federal Bank Fin. Services", cmp: 130.69 },
       { ticker: "EMMFORCE", name: "Emmforce Autotech", cmp: null },
       { ticker: "INTELLECT", name: "Intellect Design Arena", cmp: 513.2 },
@@ -88,7 +88,7 @@ window.PORTFOLIO_DATA = {
   },
 
   ipos: {
-    updated: "18 Dec 2026, 04:26 PM",
+    updated: "21 Dec 2026, 07:53 PM",
     listed: [
 
     ],

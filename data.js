@@ -4,25 +4,25 @@
 window.PORTFOLIO_DATA = {
 
   watchlist: {
-    updated: "22 Dec 2026, 05:38 PM",
+    updated: "23 Dec 2026, 05:29 PM",
     stocks: [
-      { ticker: "ADANIPORTS", name: "Adani Ports", cmp: 1817.9 },
-      { ticker: "ASTRAMICRO", name: "Astra Microwave", cmp: 1775.5 },
-      { ticker: "GPIL", name: "Godawari Power & Ispat", cmp: 212.64 },
-      { ticker: "PAYTM", name: "Paytm", cmp: 1632.0 },
-      { ticker: "HBLENGINE", name: "HBL Engineering", cmp: 714.35 },
-      { ticker: "KRISHNADEF", name: "Krishna Defence", cmp: 1581.5 },
-      { ticker: "ZENTEC", name: "Zen Technologies", cmp: 1947.9 },
-      { ticker: "MEDIASSIST", name: "Medi Assist", cmp: 242.25 },
-      { ticker: "UNIMECH", name: "Unimech Aerospace", cmp: 2053.6 },
-      { ticker: "GOLDCASE", name: "Goldcase", cmp: 19.29 },
-      { ticker: "FEDFINA", name: "Federal Bank Fin. Services", cmp: 126.57 },
+      { ticker: "ADANIPORTS", name: "Adani Ports", cmp: 1823.9 },
+      { ticker: "ASTRAMICRO", name: "Astra Microwave", cmp: 1802.6 },
+      { ticker: "GPIL", name: "Godawari Power & Ispat", cmp: 208.58 },
+      { ticker: "PAYTM", name: "Paytm", cmp: 1676.5 },
+      { ticker: "HBLENGINE", name: "HBL Engineering", cmp: 712.2 },
+      { ticker: "KRISHNADEF", name: "Krishna Defence", cmp: 1543.3 },
+      { ticker: "ZENTEC", name: "Zen Technologies", cmp: 1975.1 },
+      { ticker: "MEDIASSIST", name: "Medi Assist", cmp: 244.05 },
+      { ticker: "UNIMECH", name: "Unimech Aerospace", cmp: 2038.4 },
+      { ticker: "GOLDCASE", name: "Goldcase", cmp: 19.36 },
+      { ticker: "FEDFINA", name: "Federal Bank Fin. Services", cmp: 128.1 },
       { ticker: "EMMFORCE", name: "Emmforce Autotech", cmp: null },
-      { ticker: "INTELLECT", name: "Intellect Design Arena", cmp: 484.1 },
-      { ticker: "RATEGAIN", name: "RateGain Travel Tech", cmp: 520.3 },
-      { ticker: "NSDL", name: "NSDL", cmp: 762.45 },
-      { ticker: "NH", name: "Narayana Hrudayalaya", cmp: 1969.6 },
-      { ticker: "BDL", name: "Bharat Dynamics", cmp: 1137.5 }
+      { ticker: "INTELLECT", name: "Intellect Design Arena", cmp: 498.65 },
+      { ticker: "RATEGAIN", name: "RateGain Travel Tech", cmp: 501.65 },
+      { ticker: "NSDL", name: "NSDL", cmp: 758.35 },
+      { ticker: "NH", name: "Narayana Hrudayalaya", cmp: 1986.8 },
+      { ticker: "BDL", name: "Bharat Dynamics", cmp: 1124.0 }
     ]
   },
 
@@ -88,7 +88,7 @@ window.PORTFOLIO_DATA = {
   },
 
   ipos: {
-    updated: "22 Dec 2026, 05:38 PM",
+    updated: "23 Dec 2026, 05:29 PM",
     listed: [
 
     ],

@@ -4,7 +4,7 @@
 window.PORTFOLIO_DATA = {
 
   watchlist: {
-    updated: "24 Dec 2026, 05:23 PM",
+    updated: "25 Dec 2026, 05:18 PM",
     stocks: [
       { ticker: "ADANIPORTS", name: "Adani Ports", cmp: 1797.3 },
       { ticker: "ASTRAMICRO", name: "Astra Microwave", cmp: 1892.5 },
@@ -88,7 +88,7 @@ window.PORTFOLIO_DATA = {
   },
 
   ipos: {
-    updated: "24 Dec 2026, 05:23 PM",
+    updated: "25 Dec 2026, 05:18 PM",
     listed: [
 
     ],
